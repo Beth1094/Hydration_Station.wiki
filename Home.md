@@ -1,3 +1,4 @@
 Welcome to the ENG5220 wiki!
 
-This project will implement something...
+This project will implement a system that can alert when a beer keg in a pub or water cooler in an office is nearly empty so that they can be replaced efficiently. 
+The design will consist of a scale connected to a Raspberry Pi to detect the weight of the liquid. The embedded code will keep track of the weight of the liquid and communicate the current level remaining to a mobile application. Notifications will appear when the liquid level falls below some threshold range e.g. less than 10 pints. 
