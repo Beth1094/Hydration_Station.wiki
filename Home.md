@@ -11,7 +11,7 @@ The HX711 ADC is often used for weight scale applications as it has a pre integr
 
 When designing scales there are a few components which are required such as a regulated power source, an output amplifier and ADC all of which are incorporated into the HX711. 
 
-[Click here](https://github.com/Beth1094/Hydration_Station/wiki/Hardware) for instructions on how to build the digital scale.
+[Click here](https://github.com/Beth1094/Hydration_Station/wiki/How-to-Build-the-scale) for instructions on how to build the digital scale.
 
 ## PCB
 
