@@ -11,7 +11,7 @@ The HX711 ADC is often used for weight scale applications as it has a pre integr
 
 When designing scales there are a few components which are required such as a regulated power source, an output amplifier and ADC all of which are incorporated into the HX711. 
 
-[Click here](https://github.com/Beth1094/Hydration_Station/wiki/Hardware) for instructions on how to build the digital scale and solenoid valve.
+[Click here](https://github.com/Beth1094/Hydration_Station/wiki/Hardware) for instructions on how to build the digital scale and solenoid valve. Full list of materials used, is also found here.
 
 ## PCB
 
@@ -23,9 +23,9 @@ The HX711 class gets weight values from the data pin from the HX711 SPI ADC with
 
 When the Pi holds the clockPin high for greater than 60 ms, the HX711 goes into low power mode, holding the dataPin high. When the Pi sets the dataPin low, the HX711 wakes up, but does not have new data ready until 0.5 seconds after turning on. 
 	
-When output data are not ready for retrieval, digital output pin DOUT is high. With clock pin held low, (not reading any data) data pin pulses are 100 usec, frequency is 11.2 Hz (90 msec spacing) each high-to-low transution indicates a new value is available from the HX711
+When output data are not ready for retrieval, digital output pin DOUT is high. With clock pin held low, (not reading any data) data pin pulses are 100 usec, frequency is 11.2 Hz (90 msec spacing) each high-to-low transution indicates a new value is available from the HX711.
 	
-The data pin goes high when data has been read, and only goes low when new data is available
+The data pin goes high when data has been read, and only goes low when new data is available.
 
 By applying 25-27 positive clock pulses at the clock pin, data is shifted out from the data output pin. Each clock pulse shifts out one bit, starting with the MSB bit first, until all 24 bits are shifted out. The 25th pulse at clock input will pull data pin back to high. Input and gain selection is controlled by adding a number of extra input clock pulses to the train after the data is collected.
 
@@ -41,4 +41,4 @@ The current set up of the code always runs the HX711 with high gain, input chann
 		
 Data is 24 bit two's-complement differential signal min value is -8388608, max value is 8388607.
 
-[Code](https://github.com/Beth1094/Hydration_Station/tree/master/Code)
+Find the code for the scales [here](https://github.com/Beth1094/Hydration_Station/tree/master/Code)
