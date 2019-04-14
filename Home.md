@@ -11,6 +11,11 @@ The HX711 ADC is often used for weight scale applications as it has a pre integr
 
 When designing scales there are a few components which are required such as a regulated power source, an output amplifier and ADC  all of which are incorporated into the HX711. 
 
+[Hardware used](https://github.com/Beth1094/Hydration_Station/wiki/Hardware)
+
+## PCB
+
+[PCB_readme](https://github.com/Beth1094/Hydration_Station/blob/master/PCB/PCB%20Design.md)
 
 ## Software 
 The HX711 class gets weight values from the data pin from the HX711 SPI ADC with scaling and taring. The tare value is not scaled, but in raw A/D units. The SPI pins: SCK pin (clock pin MOSI data line/pin 19 on Raspberry) and the DOUT pin (data pin MISO/pin 21 on Raspberry), were used to retrieve data from the HX711 ADC as well as input selection (here SPI mode 0 was used), gain selection of the programmable gain amplifier and to control power down. The Raspberry pi was used to control the clock signal on the MOSI pin and a range of possible SPI bus speeds or SPI clock frequencies are possible for SPI devices: 0.5, 1, 2, 4, 8, 16, 32 MHz. 
@@ -35,3 +40,5 @@ The HX711 interface needs at least 25 clock pulses, but the SPI hardware is only
 The current set up of the code always runs the HX711 with high gain, input channel A, by using 25 pulses but this is easily changeable within the code. This maps onto a pulsedThread train with 25 pulses with 1 us delay and duration time.
 		
 Data is 24 bit two's-complement differential signal min value is -8388608, max value is 8388607.
+
+[Code](https://github.com/Beth1094/Hydration_Station/tree/master/Code)
