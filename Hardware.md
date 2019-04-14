@@ -39,6 +39,19 @@
 
 ![Loadcell](https://github.com/Beth1094/Hydration_Station/blob/master/hardware/loadcell.jpg)
 
+## Connecting the raspberry pi to the PCB
+
+* VCC should be connected to Pin 1 on the pi (3.3V)
+* SCK connected to Pin 19
+* DAT connected to Pin 21
+* GND connected to Pin 20
+* SCK is MOSI, DAT is MISO
+
+## Connecting the PCB to the solenoid circuit
+* Pin headers J5 and J6 connect the hydroelectric valve
+* Pin headers J1 and J2 are connected to the 12V battery supply for the solenoid
+* Pin headers J3 and J4 connect to the raspberry pi, one should be attached to the ground pin and the other to the 3.3V supply
+
 ## Water bottle and valve
 * Secure one end of the solenoid valve to the neck of the water bottle (the end that the water flows out of) and secure a funnel to the other end, using the 'o' rings as required.
 * Connect the solenoid to the PCB and power source.
