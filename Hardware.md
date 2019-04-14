@@ -2,8 +2,8 @@
 
 ## Materials Required
 * 5kg load cell
-* spacers: M4 x2, M3 x2
-* chip board
+* screws & nuts: M4 x2, M3 x2
+* chip board x2
 * funnel
 * water bottle with dispenser
 * rubber "o" rings
@@ -29,3 +29,7 @@
 * hot glue gun
 
 # How to build
+* The two pieces of wood or chip board should be cut to size.
+* Drill two holes in each piece of wood, lining them up with the holes in the load cell (note: the load cell used in this project had two different sizes of screws).
+* Ensure all screws go fully into the wood so the top and bottom of it is flat.
+* Screw the load cell into place, using the nuts to secure everything.
