@@ -28,3 +28,4 @@
 * soldering iron
 * hot glue gun
 
+# How to build
