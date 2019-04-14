@@ -10,4 +10,4 @@
 * 10 µF capacitors x2
 * transistor 
 * 3.3 µH inductor
-* 8.2 k
+* 8.2 kΩ
