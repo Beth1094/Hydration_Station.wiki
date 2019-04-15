@@ -45,5 +45,7 @@ The code can be executed using the commands:
 
 After executing the code, it will calculate the tare. The scale needs to be calibrated using a known weight to be able to be used properly. There is a "scale" parameter in the code which needs to be set. The scale can be calibrated by running the code without and weight on the scale. One the scale starts to output weight values a known weight should be placed on the scale. To work out the scaling factor, the output value needs to be divided by the known weight, and then this parameter should be altered in the code before the scale can be used. 
 
+The code was inspired by some code found at this link for another ADC: http://www.hertaville.com/interfacing-an-spi-adc-mcp3008-chip-to-the-raspberry-pi-using-c.html. It has been heavily modified for our particular ADC.
+
 
 Find the code for the scales [here](https://github.com/Beth1094/Hydration_Station/tree/master/Code)
