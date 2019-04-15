@@ -39,9 +39,9 @@ The current set up of the code always runs the HX711 with high gain, input chann
 
 To be able to run the code for this project SPI needs to be activated on the Raspberry Pi. The following link explains how to do this: https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial
 The code can be executed using the commands:
->cmake
->make
->./HX711
+cmake<br/>
+make<br/>
+./HX711
 
 After executing the code, it will calculate the tare. The scale needs to be calibrated using a known weight to be able to be used properly. There is a "scale" parameter in the code which needs to be set. The scale can be calibrated by running the code without and weight on the scale. One the scale starts to output weight values a known weight should be placed on the scale. To work out the scaling factor, the output value needs to be divided by the known weight, and then this parameter should be altered in the code before the scale can be used. 
 
