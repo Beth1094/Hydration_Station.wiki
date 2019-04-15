@@ -38,7 +38,7 @@ The HX711 interface needs at least 25 clock pulses, but the SPI hardware is only
 The current set up of the code always runs the HX711 with high gain, input channel A, by using 25 pulses but this is easily changeable within the code. Data is 24 bit two's-complement differential signal min value is -8388608, max value is 8388607 in raw A/D units.
 
 To be able to run the code for this project SPI needs to be activated on the Raspberry Pi. The following link explains how to do this: https://learn.sparkfun.com/tutorials/raspberry-pi-spi-and-i2c-tutorial
-The code can be executed using the commands:
+The code can be executed using the commands:<br/>
 cmake<br/>
 make<br/>
 ./HX711
