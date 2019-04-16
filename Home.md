@@ -4,6 +4,8 @@ This project will implement a real-time system that will monitor the liquid leve
 
 The Hydration-Station Server will run on the Raspberry Pi which is running Raspbian Stretch OS. The Client application will run on a Windows 10 machine. The user will be able to interact with the system via the Hydration-Station website which will display the current liquid level (in a suitable unit e.g. litres). It will also include several other features: a warning notification when the liquid level is less than 'x' litres, user calibration to allow the monitoring to be reset when the cooler is changed and a stop/resume button to stop/resume the monitoring system. 
 
+The user will be given the option to refill the water container via a webpage which the embedded code will react to.
+
 ## Hardware 
 4 Load cells with an input/output wires can be used in a wheatstone bridge configuration for this project or a small load cell bar. We have chosen to use the load cell bar as it gives greater sensitivity for the measurements we are taking and works well in conjunction with HX711 ADC. The load cell has been mounted between 2 planks of chip board using 4 spacers. 
 
@@ -46,6 +48,11 @@ make<br/>
 After executing the code, it will calculate the tare. The scale needs to be calibrated using a known weight to be able to be used properly. There is a "scale" parameter in the code which needs to be set. The scale can be calibrated by running the code without and weight on the scale. One the scale starts to output weight values a known weight should be placed on the scale. To work out the scaling factor, the output value needs to be divided by the known weight, and then this parameter should be altered in the code before the scale can be used. 
 
 The code was inspired by some code found at this link for another ADC: http://www.hertaville.com/interfacing-an-spi-adc-mcp3008-chip-to-the-raspberry-pi-using-c.html. It has been heavily modified for our particular ADC.
+
+Node.js was used to host an http server. Ensure node.js is installed to run the server. To run use the commands:
+node webserver.js<br/>
+
+The webpage can then be found at http://http://[RaspberryPi_IP]:8080 where there is a checkbox that the user can use to switch the solenoid valve on and off to refill the water container. 
 
 
 Find the code for the scales [here](https://github.com/Beth1094/Hydration_Station/tree/master/Code)
