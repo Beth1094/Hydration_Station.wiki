@@ -49,10 +49,10 @@ After executing the code, it will calculate the tare. The scale needs to be cali
 
 The code was inspired by some code found at this link for another ADC: http://www.hertaville.com/interfacing-an-spi-adc-mcp3008-chip-to-the-raspberry-pi-using-c.html. It has been heavily modified for our particular ADC.
 
-Node.js was used to host an http server. Ensure node.js is installed to run the server. To run use the commands:
+Node.js was used to host an http server. Ensure node.js is installed to run the server. To run use the command:
 node webserver.js<br/>
 
-The webpage can then be found at http://http://[RaspberryPi_IP]:8080 where there is a checkbox that the user can use to switch the solenoid valve on and off to refill the water container. 
+The webpage can then be found at "http://http://[RaspberryPi_IP]:8080" where there is a checkbox that the user can use to switch the solenoid valve on and off to refill the water container. 
 
 
 Find the code for the scales [here](https://github.com/Beth1094/Hydration_Station/tree/master/Code)
